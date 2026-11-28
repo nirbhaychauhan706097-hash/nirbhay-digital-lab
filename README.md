@@ -78,3 +78,4 @@ These are intentionally public links on the portfolio contact page. The WhatsApp
 6. Later, push changes to the connected GitHub repository to trigger redeployment.
 
 Vercel Hobby is free for personal, non-commercial projects and has usage limits. Review current plan terms before using this site as a commercial business/service website.
+Portfolio deployment trigger - November 2026
