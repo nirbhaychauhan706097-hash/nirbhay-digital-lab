@@ -88,7 +88,8 @@
 .contact-orbit{width:220px;height:220px;border:1px solid #6c3b1d;transform:rotate(45deg);display:flex;align-items:center;justify-content:center;position:relative;margin:0 auto;background:radial-gradient(circle,#ff7a1a19,transparent 65%)}
 .contact-orbit-inner{transform:rotate(-45deg);display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--orange);font:9px var(--mono);letter-spacing:.12em;text-align:center}
 .contact-orbit-inner svg{width:30px;height:30px}
-.contact-orbit>small{position:absolute;bottom:18px;left:50%;transform:translateX(-50%) rotate(-45deg);white-space:nowrap;color:#9b806a;font:7px var(--mono);letter-spacing:.08em}
+.contact-orbit-caption{display:block;text-align:center;white-space:nowrap;color:#9b806a;font:7px var(--mono);letter-spacing:.08em;margin:-6px auto 0}
+.contact-orbit>small{display:none}
 .contact-channel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:10px 0 25px}
 .contact-channel{min-height:225px;padding:23px;border:1px solid #342d26;background:linear-gradient(145deg,#171411,#100f0e);display:flex;flex-direction:column;align-items:flex-start;transition:transform .25s,border-color .25s,background .25s}
 .contact-channel:hover{transform:translateY(-4px);border-color:#a45a26;background:linear-gradient(145deg,#20160f,#111)}
@@ -100,7 +101,7 @@
 .contact-channel>span{display:flex;align-items:center;gap:7px;color:var(--orange);font:8px var(--mono);letter-spacing:.07em;margin-top:auto}
 .contact-channel>span svg{width:13px}
 .contact-privacy-note{font:8px var(--mono);letter-spacing:.04em;line-height:1.8;color:#7f776e;padding:18px 0 35px}
-@media(max-width:700px){.contact-hero-v2{grid-template-columns:1fr;padding:38px 0 35px}.contact-orbit{width:150px;height:150px;margin:12px auto 25px}.contact-orbit-inner svg{width:23px}.contact-channel-grid{grid-template-columns:1fr}.contact-channel{min-height:190px;padding:19px}.contact-hero-v2 h1{font-size:58px}}
+@media(max-width:700px){.contact-hero-v2{grid-template-columns:1fr;padding:38px 0 35px}.contact-orbit{width:150px;height:150px;margin:12px auto 0}.contact-orbit-caption{margin:8px auto 25px;font-size:7px}.contact-orbit-inner svg{width:23px}.contact-channel-grid{grid-template-columns:1fr}.contact-channel{min-height:190px;padding:19px}.contact-hero-v2 h1{font-size:58px}}
 
 /* Progressive Web App install affordance */
 .pwa-install-trigger{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:9px;padding:13px 16px;background:var(--orange);color:#160d07;border:1px solid var(--orange);font:9px var(--mono);letter-spacing:.08em;box-shadow:0 8px 30px #0008;cursor:pointer;transition:transform .2s,background .2s}
