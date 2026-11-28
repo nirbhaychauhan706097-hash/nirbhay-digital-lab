@@ -101,3 +101,18 @@
 .contact-channel>span svg{width:13px}
 .contact-privacy-note{font:8px var(--mono);letter-spacing:.04em;line-height:1.8;color:#7f776e;padding:18px 0 35px}
 @media(max-width:700px){.contact-hero-v2{grid-template-columns:1fr;padding:38px 0 35px}.contact-orbit{width:150px;height:150px;margin:12px auto 25px}.contact-orbit-inner svg{width:23px}.contact-channel-grid{grid-template-columns:1fr}.contact-channel{min-height:190px;padding:19px}.contact-hero-v2 h1{font-size:58px}}
+
+/* Progressive Web App install affordance */
+.pwa-install-trigger{position:fixed;right:22px;bottom:22px;z-index:80;display:inline-flex;align-items:center;gap:9px;padding:13px 16px;background:var(--orange);color:#160d07;border:1px solid var(--orange);font:9px var(--mono);letter-spacing:.08em;box-shadow:0 8px 30px #0008;cursor:pointer;transition:transform .2s,background .2s}
+.pwa-install-trigger:hover{background:#ff9950;transform:translateY(-3px)}
+.pwa-help-backdrop{position:fixed;inset:0;z-index:100;background:#000b;display:grid;place-items:center;padding:20px}
+.pwa-help{position:relative;width:min(100%,440px);padding:30px;background:#141210;border:1px solid #65401f;box-shadow:0 25px 80px #000b}
+.pwa-help-close{position:absolute;right:15px;top:15px;background:transparent;border:0;color:#bcb2a6;cursor:pointer;padding:6px}
+.pwa-help-kicker{font:9px var(--mono);letter-spacing:.13em;color:var(--orange)}
+.pwa-help h2{font-size:clamp(30px,7vw,42px);line-height:.98;letter-spacing:-.07em;margin:22px 0 14px}
+.pwa-help p,.pwa-help li{font-size:12px;line-height:1.85;color:#b4aaa0}
+.pwa-help ol{padding-left:20px;margin:16px 0}
+.pwa-help li{padding:3px 0}
+.pwa-help b{color:#f1eee9}
+.pwa-help .pwa-help-note{border-top:1px solid var(--line);padding-top:15px;margin:18px 0 0;color:#8e857b;font-size:10px}
+@media(max-width:600px){.pwa-install-trigger{right:14px;bottom:14px;padding:12px 14px}.pwa-help{padding:26px 22px}}

@@ -78,4 +78,12 @@ These are intentionally public links on the portfolio contact page. The WhatsApp
 6. Later, push changes to the connected GitHub repository to trigger redeployment.
 
 Vercel Hobby is free for personal, non-commercial projects and has usage limits. Review current plan terms before using this site as a commercial business/service website.
-Portfolio deployment trigger - November 2026
+
+
+## Installable app (PWA)
+
+The site can be installed from supported browsers using the **Install App** control.
+It uses `public/manifest.webmanifest` for app metadata and icons, and `public/sw.js`
+for the offline app shell and runtime asset caching. On iPhone/iPad, open the site
+in Safari and use Share → Add to Home Screen. The install control shows these
+instructions when the browser does not expose a native install prompt.
