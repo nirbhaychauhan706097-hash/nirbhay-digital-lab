@@ -15,7 +15,8 @@ export default function Contact(){
     <h1>LET’S BUILD<br/>SOMETHING<span>.</span></h1>
     <p className="contact-copy">Have an idea, project, collaboration or opportunity? Choose the channel that works best. I’m interested in thoughtful conversations around digital products, marketing, technology and learning.</p>
    </div>
-   <div className="contact-orbit"><div className="contact-orbit-inner"><Send/><span>LET’S<br/>CONNECT</span></div><small>DIRECT / HUMAN / OPEN</small></div>
+   <div className="contact-orbit"><div className="contact-orbit-inner"><Send/><span>LET’S<br/>CONNECT</span></div></div>
+   <small className="contact-orbit-caption">DIRECT / HUMAN / OPEN</small>
   </div>
   <section className="contact-channel-grid" aria-label="Contact channels">
    <a className="contact-channel email-channel" href={`mailto:${email}?subject=Portfolio%20Enquiry`}>
